@@ -1,0 +1,7 @@
+{
+  "name": "session-overview",
+  "version": "0.2.0",
+  "description": "看板列出哪些 Claude Code session 還沒完，輸入框上方顯示件數",
+  "author": { "name": "minuet878-prog" },
+  "types": "./types/index.d.ts"
+}

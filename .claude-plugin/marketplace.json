@@ -1,0 +1,12 @@
+{
+  "name": "session-overview",
+  "description": "A kanban board in Claude Desktop that shows which Claude Code sessions are not finished yet.",
+  "owner": { "name": "minuet878-prog" },
+  "plugins": [
+    {
+      "name": "session-overview",
+      "source": "./",
+      "description": "Kanban board of unfinished Claude Code sessions, with a count above the prompt."
+    }
+  ]
+}
